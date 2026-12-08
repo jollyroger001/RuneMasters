@@ -2,7 +2,18 @@
 
 RuneMasters is a turn-based, hex-grid strategy prototype developed in Unity with C#.
 
-> This repository is the public fork maintained on GitHub. Preserve upstream attribution and review third-party assets before reuse.
+> This repository was originally forked from Alep91/RuneMasters and is now standalone. Preserve upstream attribution and review third-party assets before reuse.
+
+## What I did here
+
+This repository was originally forked from [Alep91/RuneMasters](https://github.com/Alep91/RuneMasters) and is now a standalone repository. Upstream attribution is preserved, and the MIT license still applies. I did not create the original game or its assets.
+
+My work on this fork (November 2026):
+- Expanded the README with the project and asset catalog.
+- Clarified the project setup and contribution scope, and added the MIT license.
+- Expanded the Unity and IDE ignore rules.
+
+There is currently no screenshot or demo link in this repository.
 
 ## Overview
 
